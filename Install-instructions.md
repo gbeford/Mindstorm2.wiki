@@ -1,4 +1,5 @@
-install node to verify if you have node run the following command:  node -v
+install node 
+To verify if you have node run the following command:  node -v
 
 install angular cli:` npm install -g angular -cli `
 
