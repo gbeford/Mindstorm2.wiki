@@ -17,6 +17,9 @@ to install Angular material run the following:
 
 `npm install --save @angular/material`
 
+to install Angular Animations
+
+`npm install --save @angular/animations`
 
 run the following to download any other dependencies.
 
