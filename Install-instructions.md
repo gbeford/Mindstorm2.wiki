@@ -12,12 +12,15 @@ if the version is old do the following:
 
 `npm install -g angular -cli`
 
+Install Angular Bootstrap
 
-to install Angular material run the following:
+`npm install --save @ng-bootstrap/ng-bootstrap`
+
+Install Angular material run the following:
 
 `npm install --save @angular/material`
 
-to install Angular Animations
+Install Angular Animations
 
 `npm install --save @angular/animations`
 
