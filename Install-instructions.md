@@ -14,7 +14,7 @@ if the version is old do the following:
 
 Install Angular Bootstrap
 
-`npm install --save @ng-bootstrap/ng-bootstrap`
+`npm install bootstrap --save`
 
 Install Angular material run the following:
 
