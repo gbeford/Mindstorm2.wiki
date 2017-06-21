@@ -1,7 +1,7 @@
 install node 
 To verify if you have node run the following command:  node -v
 
-install angular cli:` npm install -g angular -cli `
+install angular cli:` npm install -g @angular/cli `
 
 if you have already it already verify that you have the current version. Run the following to verify the version: ` ng -v`
 
