@@ -1,6 +1,6 @@
 Getting Started 
 
-You'll need Node version > 6.9.x and Node Package Manager (npm) > 3.x.x. Once you have both, try to install the Angular CLI using npm.
+You'll need Node Once you it, try to install the Angular CLI using npm.
 
 
 `npm install -g @angular/cli`
