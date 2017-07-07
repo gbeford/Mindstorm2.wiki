@@ -24,6 +24,10 @@ Install Angular Animations
 
 `npm install --save @angular/animations`
 
+Angular UI Grid
+
+`npm install angular-ui-grid`
+
 run the following to download any other dependencies.
 
 `npm install`
